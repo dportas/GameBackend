@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<header th:fragment="header">
+    <h1 id="title"><strong>MYTHARA</strong></h1>
+    <h2 id="secondary-title"><em>Los Hijos del Hielo y el Trueno</em></h2>
+    <nav>
+        <a th:href="@{/}">Inicio</a>
+        <a th:href="@{/login}">Login</a>
+        <a th:href="@{/mundo}">Mundo</a>
+        <a th:href="@{/novedades}">Novedades</a>
+    </nav>
+</header>
+</body>
+</html>

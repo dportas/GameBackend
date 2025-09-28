@@ -1,0 +1,19 @@
+-- Crear el usuario "mafubase" (funciona como tu schema)
+-- CREATE USER MAFUMET IDENTIFIED BY MAFUMET;
+-- GRANT CREATE TABLE TO MAFUMET;
+-- GRANT CREATE SEQUENCE TO MAFUMET;
+-- GRANT CREATE VIEW TO MAFUMET;
+-- GRANT CREATE TRIGGER TO MAFUMET;
+-- GRANT CREATE PROCEDURE TO MAFUMET;
+-- ALTER USER MAFUMET ACCOUNT UNLOCK;
+-- ✅ Permite iniciar sesión
+-- GRANT CREATE SESSION TO MAFUMET;
+-- ✅ Permisos básicos para desarrollo con Hibernate
+-- GRANT CONNECT, RESOURCE TO MAFUMET;
+
+-- Dar privilegios básicos de conexión y recursos
+
+-- GRANT UNLIMITED TABLESPACE TO MAFUMET;
+
+-- Permitirle usar espacio en el tablespace USERS
+-- ALTER USER MAFUMET QUOTA UNLIMITED ON USERS;

@@ -1,0 +1,237 @@
+Listado de rutas de carpetas para el volumen Windows
+El número de serie del volumen es 6E36-ED6A
+C:.
+¦   pom.xml
+¦   tree.txt
+¦   tree2.txt
+¦   tree3.txt
+¦   tree4.txt
+¦   
++---.continue
+¦   +---prompts
+¦           new-prompt.yaml
+¦           
++---.idea
+¦   ¦   .gitignore
+¦   ¦   .name
+¦   ¦   compiler.xml
+¦   ¦   easycode.ignore
+¦   ¦   encodings.xml
+¦   ¦   jarRepositories.xml
+¦   ¦   misc.xml
+¦   ¦   workspace.xml
+¦   ¦   
+¦   +---codeStyles
+¦   ¦       codeStyleConfig.xml
+¦   ¦       
+¦   +---easycode
+¦   ¦       codebase-v2.xml
+¦   ¦       
+¦   +---sonarlint
+¦       +---issuestore
+¦       ¦   ¦   index.pb
+¦       ¦   ¦   
+¦       ¦   +---3
+¦       ¦   ¦   +---e
+¦       ¦   ¦           3e18abdded50e7f0146bee523faa189fbb850941
+¦       ¦   ¦           
+¦       ¦   +---f
+¦       ¦       +---a
+¦       ¦               fa6a7be300f5ae5d563302cfe843923ab90498e1
+¦       ¦               
+¦       +---securityhotspotstore
+¦           ¦   index.pb
+¦           ¦   
+¦           +---3
+¦           ¦   +---e
+¦           ¦           3e18abdded50e7f0146bee523faa189fbb850941
+¦           ¦           
+¦           +---f
+¦               +---a
+¦                       fa6a7be300f5ae5d563302cfe843923ab90498e1
+¦                       
++---src
+¦   +---main
+¦   ¦   +---java
+¦   ¦   ¦   +---com
+¦   ¦   ¦       +---mafumet
+¦   ¦   ¦           +---login
+¦   ¦   ¦               ¦   LoginApplication.java
+¦   ¦   ¦               ¦   
+¦   ¦   ¦               +---controller
+¦   ¦   ¦               ¦   ¦   AuthController.java
+¦   ¦   ¦               ¦   ¦   DashboardController.java
+¦   ¦   ¦               ¦   ¦   GameCharacterController.java
+¦   ¦   ¦               ¦   ¦   PageController.java
+¦   ¦   ¦               ¦   ¦   RegisterController.java
+¦   ¦   ¦               ¦   ¦   UserController.java
+¦   ¦   ¦               ¦   ¦   
+¦   ¦   ¦               ¦   +---dto
+¦   ¦   ¦               ¦           JwtResponse.java
+¦   ¦   ¦               ¦           LoginRequest.java
+¦   ¦   ¦               ¦           RegisterRequest.java
+¦   ¦   ¦               ¦           
+¦   ¦   ¦               +---repo
+¦   ¦   ¦               ¦   ¦   GameCharacterRepository.java
+¦   ¦   ¦               ¦   ¦   UserRepository.java
+¦   ¦   ¦               ¦   ¦   
+¦   ¦   ¦               ¦   +---model
+¦   ¦   ¦               ¦           GameCharacter.java
+¦   ¦   ¦               ¦           User.java
+¦   ¦   ¦               ¦           
+¦   ¦   ¦               +---security
+¦   ¦   ¦               ¦   ¦   CustomUserDetailsService.java
+¦   ¦   ¦               ¦   ¦   SecurityConfig.java
+¦   ¦   ¦               ¦   ¦   
+¦   ¦   ¦               ¦   +---jwt
+¦   ¦   ¦               ¦           JwtAuthFilter.java
+¦   ¦   ¦               ¦           JwtService.java
+¦   ¦   ¦               ¦           
+¦   ¦   ¦               +---service
+¦   ¦   ¦                       GameCharacterService.java
+¦   ¦   ¦                       PasswordValidator.java
+¦   ¦   ¦                       UserService.java
+¦   ¦   ¦                       
+¦   ¦   +---resources
+¦   ¦       ¦   application.properties
+¦   ¦       ¦   keystore.p12
+¦   ¦       ¦   oldapplication.yml
+¦   ¦       ¦   
+¦   ¦       +---db
+¦   ¦       ¦   +---migration
+¦   ¦       ¦           V1__create_database.sql
+¦   ¦       ¦           V2__create_tables.sql
+¦   ¦       ¦           V3__AdminUser.sql
+¦   ¦       ¦           V4__DropRoleTableRoleInUserTable.sql
+¦   ¦       ¦           V5__RoleDefaultValue.sql
+¦   ¦       ¦           
+¦   ¦       +---static
+¦   ¦       ¦   +---css
+¦   ¦       ¦   ¦       styles.css
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---img
+¦   ¦       ¦   ¦       favicon.ico
+¦   ¦       ¦   ¦       favicon.png
+¦   ¦       ¦   ¦       FondoValdheim.png
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---js
+¦   ¦       ¦           auth.js
+¦   ¦       ¦           dashborad.js
+¦   ¦       ¦           login.js
+¦   ¦       ¦           register.js
+¦   ¦       ¦           validator.js
+¦   ¦       ¦           
+¦   ¦       +---templates
+¦   ¦           ¦   dashboard.html
+¦   ¦           ¦   index.html
+¦   ¦           ¦   layout.html
+¦   ¦           ¦   login.html
+¦   ¦           ¦   mundo.html
+¦   ¦           ¦   novedades.html
+¦   ¦           ¦   register.html
+¦   ¦           ¦   
+¦   ¦           +---fragments
+¦   ¦                   footer.html
+¦   ¦                   header.html
+¦   ¦                   
+¦   +---test
+¦       +---java
++---target
+    +---classes
+    ¦   ¦   application.properties
+    ¦   ¦   keystore.p12
+    ¦   ¦   oldapplication.yml
+    ¦   ¦   
+    ¦   +---com
+    ¦   ¦   +---mafumet
+    ¦   ¦       +---login
+    ¦   ¦           ¦   LoginApplication.class
+    ¦   ¦           ¦   
+    ¦   ¦           +---controller
+    ¦   ¦           ¦   ¦   AuthController.class
+    ¦   ¦           ¦   ¦   DashboardController.class
+    ¦   ¦           ¦   ¦   GameCharacterController.class
+    ¦   ¦           ¦   ¦   PageController.class
+    ¦   ¦           ¦   ¦   RegisterController.class
+    ¦   ¦           ¦   ¦   UserController.class
+    ¦   ¦           ¦   ¦   
+    ¦   ¦           ¦   +---dto
+    ¦   ¦           ¦           JwtResponse.class
+    ¦   ¦           ¦           LoginRequest.class
+    ¦   ¦           ¦           RegisterRequest.class
+    ¦   ¦           ¦           
+    ¦   ¦           +---repo
+    ¦   ¦           ¦   ¦   GameCharacterRepository.class
+    ¦   ¦           ¦   ¦   UserRepository.class
+    ¦   ¦           ¦   ¦   
+    ¦   ¦           ¦   +---model
+    ¦   ¦           ¦           GameCharacter.class
+    ¦   ¦           ¦           User.class
+    ¦   ¦           ¦           
+    ¦   ¦           +---security
+    ¦   ¦           ¦   ¦   CustomUserDetailsService.class
+    ¦   ¦           ¦   ¦   SecurityConfig.class
+    ¦   ¦           ¦   ¦   
+    ¦   ¦           ¦   +---jwt
+    ¦   ¦           ¦           JwtAuthFilter.class
+    ¦   ¦           ¦           JwtService.class
+    ¦   ¦           ¦           
+    ¦   ¦           +---service
+    ¦   ¦                   GameCharacterService.class
+    ¦   ¦                   PasswordValidator.class
+    ¦   ¦                   UserService.class
+    ¦   ¦                   
+    ¦   +---db
+    ¦   ¦   +---migration
+    ¦   ¦           V1__create_database.sql
+    ¦   ¦           V2__create_tables.sql
+    ¦   ¦           V3__AdminUser.sql
+    ¦   ¦           V4__DropRoleTableRoleInUserTable.sql
+    ¦   ¦           V5__RoleDefaultValue.sql
+    ¦   ¦           
+    ¦   +---static
+    ¦   ¦   +---css
+    ¦   ¦   ¦       styles.css
+    ¦   ¦   ¦       
+    ¦   ¦   +---img
+    ¦   ¦   ¦       favicon.ico
+    ¦   ¦   ¦       favicon.png
+    ¦   ¦   ¦       FondoValdheim.png
+    ¦   ¦   ¦       
+    ¦   ¦   +---js
+    ¦   ¦           auth.js
+    ¦   ¦           dashborad.js
+    ¦   ¦           login.js
+    ¦   ¦           register.js
+    ¦   ¦           validator.js
+    ¦   ¦           
+    ¦   +---templates
+    ¦       ¦   dashboard.html
+    ¦       ¦   index.html
+    ¦       ¦   layout.html
+    ¦       ¦   login.html
+    ¦       ¦   mundo.html
+    ¦       ¦   novedades.html
+    ¦       ¦   register.html
+    ¦       ¦   
+    ¦       +---fragments
+    ¦               footer.html
+    ¦               header.html
+    ¦               
+    +---generated-sources
+    ¦   +---annotations
+    +---generated-test-sources
+    ¦   +---test-annotations
+    +---maven-status
+    ¦   +---maven-compiler-plugin
+    ¦       +---compile
+    ¦       ¦   +---default-compile
+    ¦       ¦           createdFiles.lst
+    ¦       ¦           inputFiles.lst
+    ¦       ¦           
+    ¦       +---testCompile
+    ¦           +---default-testCompile
+    ¦                   createdFiles.lst
+    ¦                   inputFiles.lst
+    ¦                   
+    +---test-classes

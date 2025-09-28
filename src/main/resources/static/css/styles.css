@@ -1,0 +1,324 @@
+/* ======= GENERAL ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black url('/img/FondoValdheim.png') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'MedievalSharp', cursive;
+  color: #fff;
+}
+
+/* ======= TITULOS ======= */
+#title {
+  font-size: 5rem;
+  color: #ffd700;
+  text-align: center;
+  margin: 0;
+}
+
+#secondary-title {
+  font-size: 2rem;
+  color: #ffffff;
+  text-align: center;
+  margin: 0;
+}
+/* ======= NAV DASHBOARD ======== */
+#navDashboard {
+  background: rgba(0, 0, 0, 0.4); /* Más ligero */
+  backdrop-filter: blur(5px);    /* Difumina fondo */
+  padding: 0.75rem 1.5rem;
+  max-width: 620px;
+  margin: 0.5rem auto;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ======= NAV ======= */
+nav {
+  background: rgba(0, 0, 0, 0.4); /* Más ligero */
+  backdrop-filter: blur(5px);    /* Difumina fondo */
+  padding: 0.75rem 1.5rem;
+  max-width: 620px;
+  margin: 0.5rem auto;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+nav:hover {
+  background: rgba(0, 0, 0, 0.55);
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.1);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin: 0 0.75rem;
+  font-weight: 500;
+  font-family: 'MedievalSharp', cursive;
+  padding: 0.25rem 0.5rem;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffd700;
+  text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+/* ======= SECCIONES Y ASIDES ======= */
+section {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  max-width: 1200px;
+  margin: 0.25rem auto;
+  padding: 1rem;
+}
+
+aside {
+  background-color: rgba(17, 17, 17, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 1.5rem;
+  margin-top: 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+aside:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 25px rgba(255, 215, 0, 0.25);
+}
+
+aside h3 {
+  font-size: 1.75rem;
+  color: #ffd700;
+  font-family: 'MedievalSharp', cursive;
+  text-align: center;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 0.5rem;
+}
+
+aside h4 {
+  font-size: 1.3rem;
+  color: #ffffff;
+  font-family: 'MedievalSharp', cursive;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: left;
+  border-left: 4px solid #ffd700;
+  padding-left: 0.75rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  margin-bottom: 1rem;
+}
+
+aside p {
+  text-align: justify;
+  font-size: 1.2rem;
+  margin: 0.5rem;
+  line-height: 1.25;
+}
+
+aside li {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+aside ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+aside ul li::before {
+  content: "➤";
+  color: #ffd700;
+  margin-right: 0.5rem;
+}
+
+aside a{
+    text-align: center;
+}
+
+aside, .register-box {
+  text-align: center;
+}
+
+/* ======= RESPONSIVE NAV ======= */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+
+  #title {
+    font-size: 3rem;
+  }
+
+  #secondary-title {
+    font-size: 1.25rem;
+  }
+
+  section {
+    padding: 0.5rem;
+  }
+}
+
+/* Caja del login y registro */
+.login-box, .register-box {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;      /* más grande */
+  color:  #fff;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.6); /* brillo suave */
+  text-align: left;
+}
+
+/* Inputs */
+.input-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.input-group p {
+  margin-bottom: 0.3rem;
+  font-size: 1.2rem;
+  color: #FFF;
+}
+
+
+
+input {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  font-size: 1rem;
+}
+
+/* Input + botón 👁️ */
+.password-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.password-wrapper input {
+  flex: 1;
+}
+
+.password-wrapper .toggle-password {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #ffd700;
+}
+
+/* Link de registro dorado */
+.lr-link,
+.lr-link:link,
+.lr-link:visited {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #d4af37;          /* Dorado */
+  text-decoration: none;   /* Sin subrayado */
+  text-align: center;
+  font-family: 'MedievalSharp', cursive;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Hover efecto brillante */
+.lr-link:hover,
+.lr-link:active {
+  color: #ffd700;  /* Dorado más brillante */
+  text-shadow: 0 0 6px rgba(255, 215, 0, 0.7);
+  text-align: center;
+}
+
+/* Botón login y regsitro*/
+#lr-btn {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  border: 2px solid #ffd700;       /* borde dorado */
+  border-radius: 12px;
+  background: linear-gradient(145deg, #2a2a2a, #1a1a1a); /* degradado oscuro */
+  color: #ffd700;                  /* texto dorado */
+  font-size: 1.3rem;               /* más grande */
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'MedievalSharp', cursive; /* tipografía medieval */
+  text-shadow: 0 0 6px rgba(255, 215, 0, 0.7); /* brillo al texto */
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.25); /* sombra mágica */
+  transition: all 0.3s ease-in-out;
+}
+
+#lr-btn:hover {
+  background: linear-gradient(145deg, #3a3a3a, #222); /* un poco más claro */
+  color: #fff;                          /* texto blanco al pasar el ratón */
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6); /* glow dorado */
+  transform: scale(1.01);               /* efecto de expansión */
+}
+
+/* Mensajes de error/success */
+#login-message {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+#login-message.success {
+  color: green;
+}
+
+#login-message.error {
+  color: red;
+}
+
+.register-box {
+  border: 2px solid #d4af37; /* dorado */
+}
+/* ======= FOOTER ======= */
+footer {
+  background-color: rgba(17, 17, 17, 0.75);
+  padding: 0.5rem 2rem;
+  width: 100%;
+  max-width: 620px;
+  margin: auto;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+footer p {
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 400;
+  font-family: 'MedievalSharp', cursive;
+}
+
+.hint {
+    color: red;
+    font-size: 0.8em;
+    margin-top: 2px;
+    display: block;
+}

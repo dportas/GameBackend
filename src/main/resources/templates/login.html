@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Login -- Los Hijos del Hielo y el Trueno</title>
+    <meta name="description"
+          content="Login -- Bienvenido a Mythara - Los Hijos del Hielo y el Trueno. Un juego de rol épico en un mundo de magia, aventuras y leyendas.">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" th:href="@{/css/styles.css}"/>
+
+    <!-- Script-->
+    <script src="/js/login.js" type="module" defer></script>
+
+    <!-- Tipografía Medieval -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet"/>
+
+    <!-- Ícono del sitio -->
+    <link rel="icon" th:href="@{/img/favicon.ico}" type="image/x-icon"/>
+</head>
+<body id="body">
+
+<!-- 🔹 HEADER como fragmento -->
+<div th:replace="~{fragments/header :: header}"></div>
+
+<main>
+    <section>
+        <aside>
+            <h3>INICIA TU AVENTURA</h3>
+            <form id="login-form" autocomplete="on" novalidate>
+                <div class="input-group">
+                    <p>Introduce tu correo electrónico</p>
+                    <input type="email" id="email" placeholder="Correo electrónico" required/>
+                    <small id="email-hint"></small>
+                </div>
+                <div class="input-group password-group">
+                    <p>Introduce tu contraseña</p>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="Contraseña" required/>
+                    </div>
+                    <small id="password-hint"></small>
+                </div>
+                <button id="lr-btn" type="submit">LOGIN</button>
+                <!-- Caja de mensajes -->
+                <div id="login-message"></div>
+            </form>
+        </aside>
+    </section>
+
+    <section>
+        <aside>
+            <h3>NUEVO AVENTURERO</h3>
+            <a class="lr-link" th:href="@{/register}">REGÍSTRATE</a>
+        </aside>
+    </section>
+</main>
+
+<!-- 🔹 FOOTER como fragmento -->
+<div th:replace="~{fragments/footer :: footer}"></div>
+
+</body>
+</html>

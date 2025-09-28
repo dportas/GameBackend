@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Dashboard -- Los Hijos del Hielo y el Trueno</title>
+    <meta name="description"
+          content="Panel principal de Mythara - Los Hijos del Hielo y el Trueno. Gestiona tu personaje, aventuras y más.">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" th:href="@{/css/styles.css}"/>
+
+    <!-- Script -->
+    <script src="/js/dashboard.js" type="module" defer></script>
+
+    <!-- Tipografía Medieval -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet"/>
+
+    <!-- Ícono -->
+    <link rel="icon" th:href="@{/img/favicon.ico}" type="image/x-icon"/>
+</head>
+<body id="body">
+
+<!-- 🔹 HEADER -->
+<header class="dashboard-header">
+    <h1 id="title"><strong>MYTHARA</strong></h1>
+    <h2 id="secondary-title"><em>Los Hijos del Hielo y el Trueno</em></h2>
+    <nav>
+        <a href="#" id="logout-link">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <aside>
+            <h3>Tus personajes</h3>
+            <ul id="character-list"></ul>
+        </aside>
+    </section>
+</main>
+
+<!-- 🔹 FOOTER -->
+<div th:replace="~{fragments/footer :: footer}"></div>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>MYTHARA — Registro</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}"/>
+    <script src="/js/register.js" type="module" defer></script>
+    <!-- Tipografía Medieval -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet"/>
+
+    <!-- Ícono del sitio -->
+    <link rel="icon" href="img/favicon.png" type="image/png"/>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="MYTHARA - Los Hijos del Hielo y el Trueno"/>
+    <meta property="og:description" content="Explora un mundo épico de hielo y magia. ¡Tu leyenda comienza ahora!"/>
+    <meta property="og:image" content="https://tusitio.com/img/portada.jpg"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://tusitio.com"/>
+</head>
+<body id="body">
+
+<!-- 🔹 HEADER como fragmento -->
+<div th:replace="~{fragments/header :: header}"></div>
+
+<main>
+    <section>
+        <aside>
+            <h3>REGÍSTRATE AVENTURERO</h3>
+            <form id="register-form" autocomplete="off" novalidate>
+                <div class="input-group">
+                    <p>Elige tu nombre de usuario</p>
+                    <input type="text" id="username" placeholder="Nombre de usuario" required minlength="3"
+                           maxlength="24"/>
+                    <small class="hint" id="username-hint"></small>
+                </div>
+                <div class="input-group">
+                    <p>Introduce tu correo electrónico</p>
+                    <input type="email" id="email" placeholder="Correo electrónico" required/>
+                    <small class="hint" id="email-hint"></small>
+                </div>
+                <div class="input-group">
+                    <p>Crea tu contraseña</p>
+                    <!-- 🔹 sin icono de ojo -->
+                    <input type="password" id="password" placeholder="Contraseña" required/>
+                    <small class="hint" id="password-hint"></small>
+                </div>
+                <div class="input-group">
+                    <p>Repite tu contraseña</p>
+                    <input type="password" id="repeat-password" placeholder="Repite la contraseña" required/>
+                    <small class="hint" id="repeat-password-hint"></small>
+                </div>
+                <button id="lr-btn" type="submit">REGISTRAR</button>
+            </form>
+            <div id="message" class="message-box" role="status" aria-live="polite"></div>
+        </aside>
+    </section>
+    <section>
+        <aside>
+            <h3>¿TIENES CUENTA?</h3>
+            <a class="lr-link" th:href="@{/login}">Inicia sesión</a>
+        </aside>
+    </section>
+</main>
+
+<!-- 🔹 FOOTER como fragmento -->
+<div th:replace="~{fragments/footer :: footer}"></div>
+
+</body>
+</html>
